@@ -9,10 +9,9 @@ const styles = {
     }
 };
 
-const AchievementsCard = () => {
+const AchievementsCard = ({ achievements }) => {
 
     const { t } = useTranslation();
-    const achievements = t("data.achievements", { returnObjects: true });
 
     return (
         <Card>
